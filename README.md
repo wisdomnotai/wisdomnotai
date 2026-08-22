@@ -1,87 +1,21 @@
 # 👋 Welcome
 
-I'm Wisdom Alawode, a Mathematics student and self-taught Data Scientist and Machine Learning Engineer passionate about building systems that think, learn, and adapt. I'm currently exploring the intersection of mathematics, artificial intelligence, backend engineering and statistics.
+I'm Wisdom Alawode, a sociology  student at the university of ibadan,  self-taught software engineer and data scientist, i'm currently focusing on developing full-stack ai applications and using my knowledge of human behaviour to build better products
 
-I enjoy turning abstract ideas into functional tools, from building machine learning models and backend APIs to research-grade AI systems. My work is guided by curiosity, precision, and a deep desire to contribute to the open-source world.
+I enjoy turning abstract ideas into functional tools, from building machine learning models to development and deployment of web apps. My work is guided by curiosity, precision, and a deep desire to contribute to the open-source world.
 
-## 🧠 Focus Areas
+##  Focus Areas
 
 - Data Preprocessing and Analysis with R, Python and SQL
 - Machine learning and Mathematical modelling
-- Backend engineering with FastAPI, and Supabase
-- Applied mathematics in AI, optimization, and algorithm design
+- Full-stack Software Engineering
 - Conversational systems, memory architecture, and reasoning models
-- Low-code/no-code AI automation and tool orchestration
+- Research in AI safety
 
-## ⚒️ What I'm Working On
+## What I'm Working On
 
-- Data Preprocessing and Analysis 
-- Developing backend systems to support and Machine Learning Models and AI-first applications
-- Studying mathematical foundations for machine learning and algorithmic design
-- Shipping tools and projects that demonstrate real-world AI value
-
-
-## 📈 Goals & Vision
-
-- Building low latency machine learning models for speed and optimization
-- Build intelligent systems that solve hard problems with simplicity and elegance  
-- Contribute meaningfully to the open-source AI ecosystem  
-- Use math + engineering to design scalable, thoughtful infrastructure  
-- Grow into impactful research or engineering roles in AI and systems development  
-- Learn relentlessly, build publicly, and collaborate openly
-
-  
-## Top Projects
-
-- [**House Income Prediction**](https://github.com/wisdomnotai/house-income-prediction)  
-  A machine learning algorithm using scikit-learn to predict the median income of a household.  
-  ⭐ 0 Stars | 🗂️ 0 Forks | 🐞 0 Issues  
-  **Primary Language:** Jupyter Notebook  
-  
-- [**Netflix Analysis**](https://github.com/wisdomnotai/netflix-analysis)  
-  An end-to-end exploratory data analysis project on Netflix show ratings and reviews.  
-  ⭐ 0 Stars | 🗂️ 0 Forks | 🐞 0 Issues  
-  **Primary Language:** Jupyter Notebook  
-  
-- [**World Happiness Report**](https://github.com/wisdomnotai/worldhappinessreport)  
-  A data visualization project on the 2019 World Happiness Report.  
-  ⭐ 0 Stars | 🗂️ 0 Forks | 🐞 0 Issues  
-  **Primary Language:** Jupyter Notebook  
-  
-- [**Netflix EDA**](https://github.com/wisdomnotai/netflix-eda)  
-  An exploratory data analysis project on Netflix movies.  
-  ⭐ 0 Stars | 🗂️ 0 Forks | 🐞 0 Issues  
-  **Primary Language:** Jupyter Notebook
-
-
-
-
-
-## Latest Blog Posts
-
-- [Exploring Data Science](https://medium.com/@alawodewisdom02)  
-- [Machine Learning Algorithms](https://medium.com/@alawodewisdom02)  
-- [Data Visualization Techniques](https://medium.com/@alawodewisdom02)
-
-
-## Recent Activity
-
-- Pushed to [House Income Prediction](https://github.com/wisdomnotai/house-income-prediction)  
-- Created [House Income Prediction](https://github.com/wisdomnotai/house-income-prediction) repository  
-- Pushed to [Netflix Analysis](https://github.com/wisdomnotai/netflix-analysis)  
-- Updated [Netflix Analysis](https://github.com/wisdomnotai/netflix-analysis)  
-- Pushed to [World Happiness Report](https://github.com/wisdomnotai/worldhappinessreport)
-
-  ## GitHub Stats
-
-- **Public Repositories:** 28  
-- **Followers:** 2  
-- **Following:** 12  
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wisdomnotai&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wisdomnotai&theme=radical&layout=compact)
-
-
+- 'polyjail' --> Harness for nvestigating Refusal Consistency Across Linguistic Framings in LLms 
+- 'heypencil' --> live survey data analytics tool
 
 
   

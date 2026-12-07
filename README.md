@@ -1,29 +1,32 @@
-# 👋 Welcome
+#GitHub is my resume.
 
-I'm Wisdom Alawode, a sociology  student at the university of ibadan,  self-taught software engineer and data scientist, i'm currently focusing on developing full-stack ai applications and using my knowledge of human behaviour to build better products
+hi!
 
-I enjoy turning abstract ideas into functional tools, from building machine learning models to development and deployment of web apps. My work is guided by curiosity, precision, and a deep desire to contribute to the open-source world.
+I'm Wisdom, a Sociology student at the University of Ibadan, Nigeria, learning to build software.
 
-##  Focus Areas
+I'm interested in backend engineering and applied AI. I enjoy understanding how systems work, experimenting with new technologies, and turning ideas into working software.
 
-- Data Preprocessing and Analysis with R, Python and SQL
-- Machine learning and Mathematical modelling
-- Full-stack Software Engineering
-- Conversational systems, memory architecture, and reasoning models
-- Research in AI safety
+most of my journey so far has involved learning Python, exploring machine learning, building small applications, and experimenting with AI tools and APIs.
 
-## What I'm Working On
+I've worked on a few projects, including Chike, an experimental AI study chatbot, and RetireReady AI, a retirement planning application I built collaboratively. I've also explored data analysis, machine learning, and mathematical modelling.
 
-- 'polyjail' --> Harness for nvestigating Refusal Consistency Across Linguistic Framings in LLms 
-- 'heypencil' --> live survey data analytics tool
+currently, I'm focusing on backend engineering with JavaScript, Node.js, and Express, alongside Python for AI and machine learning. I'm particularly curious about distributed systems, databases, cloud infrastructure, and AI agents.
 
+I'm still early in my engineering journey. most of what you'll find here is a collection of experiments, learning projects, and things I'm building as I get better.
 
-  
-## 🌐 Let’s Connect
+I believe in learning by building, documenting the process, and sharing what I learn along the way.
 
-- WhatsApp → [Chat with me](https://wa.me/2349064514452)
-- Twitter/X → [@wisdomalawode](https://twitter.com/wisdomalawode)
-- LinkedIn → [wisdom-alawode](https://www.linkedin.com/in/wisdom-alawode-991b2a34a)
-- GitHub → [github.com/wisdomalawode](https://github.com/wisdomalawode)
+outside of tech, I'm studying Sociology, exploring research ideas, and probably getting distracted by another interesting Idea.
+if you're working on something interesting, have an opportunity, or just want to talk about technology, feel free to reach out.
 
 
+
+#find me around the internet
+
+- email: "send me an email!" (mailto:alawodewisdom02@gmail.com)
+- whatsapp: "chat with me" (https://wa.me/2349064514452)
+- twitter/x: "@wisdomalawode" (https://twitter.com/wisdomalawode)
+- linkedin: "wisdom-alawode" (https://www.linkedin.com/in/wisdom-alawode-991b2a34a)
+- github: "github.com/wisdomnotai" (https://github.com/wisdomnotai)
+
+thanks for stopping by!

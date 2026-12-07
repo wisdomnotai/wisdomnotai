@@ -1,4 +1,4 @@
-GitHub is my resume.
+# GitHub is my resume.
 
 hi!
 
@@ -20,7 +20,7 @@ Outside of tech, I'm studying Sociology, exploring research ideas, and probably 
 
 If you're working on something interesting, have an opportunity, or just want to talk about technology, feel free to reach out.
 
-Find me around the internet
+# Find me around the internet
 
 - Email: "Send me an email!" (mailto:alawodewisdom02@gmail.com)
 - WhatsApp: "Chat with me" (https://wa.me/2349064514452)

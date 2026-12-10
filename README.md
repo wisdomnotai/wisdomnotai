@@ -1,6 +1,6 @@
 # GitHub is my resume.
 
-hi!
+Hi!
 
 I'm Wisdom, a Sociology student at the University of Ibadan, Nigeria, learning to build software.
 

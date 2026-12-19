@@ -6,7 +6,7 @@ I'm Wisdom, a Sociology student at the University of Ibadan, Nigeria, learning t
 
 I'm interested in backend engineering and applied AI. I enjoy understanding how systems work, experimenting with new technologies, and turning ideas into working software.
 
-Most of my journey so far has involved learning Python, exploring machine learning, building small applications, and experimenting with AI tools and APIs.
+Most of my work so far has involved python, machine learning, building small applications with NodeJs
 
 I've worked on a few projects, including Chike, an experimental AI study chatbot, and RetireReady AI, a retirement planning application I built collaboratively. I've also explored data analysis, machine learning, and mathematical modelling.
 

@@ -8,7 +8,7 @@ I'm interested in backend engineering and applied AI. I enjoy understanding how 
 
 Most of my work so far has involved python, machine learning, building small applications with NodeJs
 
-I've worked on a few projects, including Chike, an experimental AI study chatbot, and RetireReady AI, a retirement planning application I built collaboratively. I've also explored data analysis, machine learning, and mathematical modelling.
+I've worked on a few projects, including Chike, an experimental AI study chatbot, and pingogames a multiplayer party game web app, I've also explored data analysis, machine learning, and mathematical modelling.
 
 Currently, I'm focusing on backend engineering with JavaScript, Node.js, and Express, alongside Python for AI and machine learning. I'm particularly curious about distributed systems, databases, cloud infrastructure, and AI agents.
 

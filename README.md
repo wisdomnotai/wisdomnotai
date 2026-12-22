@@ -28,4 +28,4 @@ If you're working on something interesting, have an opportunity, or just want to
 - LinkedIn: "wisdom-alawode" (https://www.linkedin.com/in/wisdom-alawode-991b2a34a)
 - GitHub: "github.com/wisdomnotai" (https://github.com/wisdomnotai)
 
-Thanks for stopping by!
+Thanks for stopping bye!

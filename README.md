@@ -2,7 +2,7 @@
 
 Hi!
 
-I'm Wisdom, a Sociology student at the University of Ibadan, Nigeria, learning to build software.
+I'm Wisdom, a Sociology student at the University of Ibadan, Nigeria, building software.
 
 I'm interested in backend engineering and applied AI. I enjoy understanding how systems work, experimenting with new technologies, and turning ideas into working software.
 
